@@ -13,4 +13,14 @@ class Ticket extends Model
         'topic',
         'description',
     ];
+
+    public function scopeWaiting(Builder $query): void
+    {
+        $query->where('status', 'waiting')->orderBy('id');
+    }
+
+    public function scopeHelping(Builder $query): void
+    {
+        $query->where('status', 'helping');
+    }
 }
