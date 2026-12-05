@@ -15,6 +15,9 @@ margin-bottom: 12px; }
 .topic { background: #eef2ff; border-radius: 99px; padding: 2px 10px; font-size: 14px; margin-left: 8px; }
 .flash { background: #ecfdf5; border: 1px solid #a7f3d0; border-radius: 8px; padding: 10px 14px; }
 .error { color: #b91c1c; }
+.topic-filters { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 16px; }
+.topic-filters a { text-decoration: none; background: #f1f5f9; border-radius: 99px; padding: 4px 14px; font-size: 14px; color: #1f2933; }
+.topic-filters a.active-topic { background: #4f46e5; color: #fff; }
 </style>
 </head>
 <body>
